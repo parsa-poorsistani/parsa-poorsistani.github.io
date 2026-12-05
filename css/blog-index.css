@@ -1,0 +1,22 @@
+.blog-page {
+  padding: 2rem 0 3rem;
+}
+
+.blog-intro {
+  margin: 0 0 2rem;
+}
+
+.blog-empty {
+  padding: 1.5rem;
+  border: 1px dashed var(--white-2);
+  border-radius: 10px;
+}
+
+.blog-empty h2 {
+  margin-bottom: 0.5rem;
+  color: var(--white-1);
+}
+
+.blog-empty p {
+  margin: 0;
+}
